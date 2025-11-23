@@ -1,0 +1,19 @@
+# Source files
+src/
+
+# Config files
+tsconfig.json
+.gitignore
+
+# Test files
+*.vgm
+*.vgz
+*.mid
+test/
+
+# Development
+.vscode/
+.idea/
+
+# Logs
+*.log
